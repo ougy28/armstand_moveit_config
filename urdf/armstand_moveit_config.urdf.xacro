@@ -565,6 +565,7 @@
       upper="0"
       effort="0"
       velocity="0" />
+    <mimic joint="joint8" multiplier="-0.02" offset="0"/>
   </joint>
   <link
     name="gripper_R">
@@ -623,6 +624,7 @@
       upper="0.02"
       effort="0"
       velocity="0" />
+    <mimic joint="joint8" multiplier="0.02" offset="0"/>
   </joint>
   <link
     name="camera_link">
